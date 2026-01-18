@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "everything": {
+      "type": "local",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-everything"],
+      "tools": ["*"],
+      "env": {}
+    },
+    "filesystem": {
+      "type": "local",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."],
+      "tools": ["*"],
+      "env": {}
+    }
+  }
+}

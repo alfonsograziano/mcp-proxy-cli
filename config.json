@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "everything": {
+      "type": "local",
+      "command": "npx",
+      "tools": ["*"],
+      "args": ["-y", "@modelcontextprotocol/server-everything"],
+      "env": {}
+    },
+    "mastra": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@mastra/mcp-docs-server"],
+      "env": {}
+    }
+  }
+}

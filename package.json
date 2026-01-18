@@ -1,0 +1,66 @@
+{
+  "name": "mcp-proxy-cli",
+  "version": "0.1.0",
+  "description": "CLI tool with server-client architecture for interacting with multiple MCP servers. Supports both Cursor and VS Code Copilot configurations.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "mcp-proxy-cli": "./dist/cli/index.js",
+    "mcp-proxy-cli-server": "./dist/server/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev:server": "tsx src/server/index.ts",
+    "dev:cli": "tsx src/cli/index.ts",
+    "start:server": "node dist/server/index.js",
+    "start:cli": "node dist/cli/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cli",
+    "proxy",
+    "ai",
+    "cursor",
+    "copilot",
+    "vscode",
+    "agent",
+    "tools",
+    "ai-assistant"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/mcp-proxy-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/mcp-proxy-cli/issues"
+  },
+  "homepage": "https://github.com/yourusername/mcp-proxy-cli#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "config.cursor.example.json",
+    "config.copilot.example.json",
+    "config.copilot-full.example.json",
+    "MCP_CONFIG_SCHEMAS.md",
+    "SETUP_GUIDE.md",
+    "AGENTS.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "commander": "^12.1.0",
+    "fastify": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

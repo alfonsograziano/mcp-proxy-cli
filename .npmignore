@@ -1,0 +1,38 @@
+# Source files
+src/
+*.ts
+!*.d.ts
+tsconfig.json
+
+# Development files
+node_modules/
+.cursor/
+.vscode/
+*.log
+
+# Documentation not needed in package
+PRD.md
+IMPLEMENTATION_SUMMARY.md
+MCP_FEATURES.md
+QUICKSTART.md
+.cursor/plans/
+PUBLISHING.md
+.cursorrules
+
+# Git files
+.git/
+.gitignore
+
+# Environment
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Testing
+test/
+tests/
+*.test.ts
+*.spec.ts
